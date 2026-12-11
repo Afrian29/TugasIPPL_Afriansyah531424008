@@ -1,6 +1,7 @@
 # TugasIPPL_Afriansyah531424008
 # JadwalBelajar
-
+Link Langsung:
+https://jadwalbelajar-afriansyah.infinityfree.me/
 **JadwalBelajar** adalah aplikasi web untuk membuat jadwal belajar harian mahasiswa secara otomatis. Pengguna mengisi daftar kegiatan akademiknya — ujian, tugas, kuis, proyek, dan kegiatan umum — lengkap dengan tenggat, tingkat kesulitan, dan perkiraan total jam yang dibutuhkan; aplikasi lalu membagi jam belajar yang tersedia per hari sampai tenggat masing-masing kegiatan, sehingga belajar tidak menumpuk di menit terakhir.
 
 ## Masalah dan Pengguna
