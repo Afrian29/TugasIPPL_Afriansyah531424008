@@ -96,18 +96,6 @@ Form input:
 <img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/7a582cbc-b235-4b5b-80dc-b1c42b620879" />
 <img width="761" height="168" alt="image" src="https://github.com/user-attachments/assets/6e50f8c6-a152-48a4-94f3-1d4664e89b8a" />
 
-
-
-
-
-
-Hasil jadwal dan ringkasan:
-
-![Hasil jadwal dan ringkasan JadwalBelajar](docs/screenshot-hasil.png)
-
-[Tautan demo: ISI JIKA SUDAH DI-DEPLOY]
-
-
 ## Penggunaan LLM
 
 Aplikasi ini dibuat dengan bantuan **Freebuff** dan LLM lain, termasuk untuk merancang logika penjadwalan di `scheduler.php`, menulis kode PHP native, dan menyusun dokumentasi ini. [Tautan sesi chat: ISI TAUTAN FILE DI REPO]
